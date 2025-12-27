@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>CRUD Estudiantes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <img src="/mnt/data/27075bbc-d1cd-40e8-9d35-4ca8ac2fa636.png" alt="logo" id="logo" onerror="this.style.display='none'"/>
+    <h1>CRUD de Estudiantes (Create · Read · Update · Delete)</h1>
+    <p class="hint"></p>
+  </header>
+
+  <main>
+    <section id="form-section">
+      <h2 id="form-title">Crear usuario</h2>
+      <form id="user-form">
+        <input type="hidden" id="user-id" />
+        <div class="row"><input type="text" id="name" placeholder="Nombre" required /></div>
+        <div class="row"><input type="email" id="email" placeholder="Email" required /></div>
+        <div class="row">
+          <button type="submit" id="save-btn">Guardar</button>
+          <button type="button" id="cancel-btn" class="secondary" style="display:none">Cancelar</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="list-section">
+      <h2>Lista de usuarios</h2>
+      <table id="users-table">
+        <thead><tr><th>ID</th><th>Nombre</th><th>Email</th><th>Acciones</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p id="empty" style="display:none">No hay usuarios aún.</p>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>

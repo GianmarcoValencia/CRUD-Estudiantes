@@ -1,0 +1,19 @@
+
+:root{--accent:#2563eb;--bg:#f7f9fc;--card:#ffffff}
+*{box-sizing:border-box}
+body{font-family:Inter, Arial, sans-serif;background:var(--bg);margin:0;color:#111}
+header{background:linear-gradient(90deg, #fff 0%, #f0f6ff 100%);padding:20px 24px;border-bottom:1px solid #e6eef9;display:flex;align-items:center;gap:16px}
+#logo{width:64px;height:64px;object-fit:cover;border-radius:8px}
+h1{margin:0;font-size:20px}
+main{padding:24px;display:grid;grid-template-columns:320px 1fr;gap:24px}
+#form-section{background:var(--card);padding:16px;border-radius:8px;box-shadow:0 6px 18px rgba(41,51,73,0.06)}
+#list-section{background:var(--card);padding:16px;border-radius:8px;box-shadow:0 6px 18px rgba(41,51,73,0.06)}
+input[type="text"], input[type="email"]{width:100%;padding:10px;border:1px solid #dbe7ff;border-radius:6px;margin-bottom:8px}
+button{background:var(--accent);color:#fff;padding:10px 12px;border:none;border-radius:6px;cursor:pointer}
+button.secondary{background:#e6eef9;color:#0b3a66}
+.row{margin-bottom:8px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px;border-bottom:1px solid #f1f5fb;text-align:left}
+.actions button{margin-right:8px}
+.hint{margin:4px 0 0;color:#556677;font-size:13px}
+@media(max-width:800px){main{grid-template-columns:1fr;}}
